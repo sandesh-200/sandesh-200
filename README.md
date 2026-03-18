@@ -4,7 +4,11 @@
 [![Email](https://img.shields.io/badge/Email-dsandesh263@gmail.com-blue)](mailto:dsandesh263@gmail.com) 
 [![Phone](https://img.shields.io/badge/Phone-+977%209811333383-green)](tel:+9779811333383)
 
-I’m a Full Stack Developer and Computer Science student at Tribhuvan University (Expected Graduation: 2027). I specialize in building scalable web applications using modern technologies and have a strong foundation in both backend and frontend development.
+I’m a software engineer from Nepal focused on building scalable backend systems and full-stack applications. My work spans APIs, data pipelines, real-time systems, and modern web interfaces.
+
+I have worked on AI-powered applications, recommendation systems, real-time platforms, and data-driven products using technologies like Django, Node.js, React, PostgreSQL, and Redis.
+
+Recently, I’ve worked on projects involving voice-based AI systems, university recommendation engines powered by large datasets, and real-time web applications designed for reliability and scale.
 
 ---
 
