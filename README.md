@@ -20,6 +20,8 @@ Recently, I’ve worked on projects involving voice-based AI systems, university
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) 
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) 
+![Next](https://img.shields.io/badge/-Next-11557C?style=flat-square&logo=nextdotjs&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/-shadcn/ui-000000?style=flat-square&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) 
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) 
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) 
@@ -30,6 +32,7 @@ Recently, I’ve worked on projects involving voice-based AI systems, university
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![Redis](https://img.shields.io/badge/-Redis-11557C?style=flat-square&logo=redis&logoColor=red)
+![Github Actions](https://img.shields.io/badge/-GithubActions-11557C?style=flat-square&logo=githubactions&logoColor=red)
 
 - **Backend**: Django, Flask, Django Rest Framework, Node.js, Express
 - **Frontend**: React, JavaScript, Bootstrap
